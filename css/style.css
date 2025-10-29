@@ -1,0 +1,97 @@
+/* all common CSS start  */
+*{
+    margin:0;
+    padding:0;
+    outline: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+
+.container{
+    width: 1170px;
+    margin:0 auto;
+}
+/* all common CSS end  */
+
+
+/* header part start  */
+.headerPart{
+
+    
+    background: teal;
+     }
+     .menu{
+        text-align: center;
+     }
+    .menu ul li {
+        display: inline-block;
+    }
+    .menu ul li a{
+        padding :0 50px;
+        text-transform: uppercase;
+        color:azure;
+        line-height: 80px;
+        font-family:"Oswald",sans-serif;
+        font-weight: 700;
+        font-size: 20px;
+        transition: all linear 4s;
+    }
+    .menu ul li a:hover{
+        color: brown;
+    }
+   
+/* header part end  */
+/* Banner Part Start  */
+.bannerPart{
+    
+     
+    background: url(../images/1122.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.overly{
+    padding: 250px 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    
+}
+.bannerText{
+    text-align: center;
+    color: aliceblue;
+    text-transform: uppercase;
+    font-family:"Oswald",sans-serif;
+    font-weight: 800px;
+
+}
+.bannerText h1{
+    display: inline-block;
+    position: relative;
+}
+.bannerText h1::before{
+    position: absolute;
+    height: 2px;
+    width: 0px;
+    background: red;
+    content: "";
+    left:0;
+    bottom:0;
+    transition: 4s;
+}
+.bannerText h1::after{
+    position: absolute;
+    height: 2px;
+    width: 0px;
+    background: red;
+    content: "";
+    right:0;
+    top:0;
+    transition: 4s;
+}
+.bannerText h1:hover::before{
+    width: 50%;
+}
+.bannerText h1:hover::after{
+    width: 50%;
+}
+/* Banner Part End  */
